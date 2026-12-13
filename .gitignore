@@ -1,0 +1,56 @@
+# Dependencies & package manager caches
+node_modules/
+.npm/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs & TypeScript / Vite caches
+dist-ssr/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+
+# OS files (Windows / macOS)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local AI tooling, test artifacts & deploy outputs
+.claude/
+.cursor/
+.gemini/
+.playwright-mcp/
+playwright-report/
+test-results/
+deploy/
+
+# Works media (videos/large images): large in size and personal content, excluded from git.
+# Only keep section cover placeholders (public/works/covers/); place other media locally or serve via CDN.
+public/works/*
+!public/works/covers/
+
+# Compression script log
+scripts/compress-media.log
